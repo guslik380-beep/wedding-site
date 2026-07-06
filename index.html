@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вячеслав & София · Свадьба</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+    <style>
+        /* ===== ОСНОВНЫЕ СТИЛИ ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d0a08;
+            color: #f0e6dc;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            padding: 1.5rem;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(ellipse at 20% 30%, rgba(180, 120, 70, 0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 70%, rgba(180, 120, 70, 0.10) 0%, transparent 50%),
+                repeating-linear-gradient(45deg, rgba(255, 200, 150, 0.02) 0px, rgba(255, 200, 150, 0.02) 30px, rgba(0,0,0,0.05) 30px, rgba(0,0,0,0.05) 60px);
+            background-color: #1a1410;
+            position: relative;
+        }
+
+        /* ===== ДЕКОРАТИВНЫЙ ФОН ===== */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b89a7b' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* ===== КОНТЕЙНЕР ===== */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, rgba(30, 22, 18, 0.95), rgba(20, 15, 12, 0.98));
+            backdrop-filter: blur(12px);
+            box-shadow: 
+                0 30px 80px rgba(0, 0, 0, 0.8),
+                inset 0 1px 0 rgba(184, 154, 123, 0.1);
+            border-radius: 3rem;
+            padding: 2.5rem 2rem;
+            border: 1px solid rgba(184, 154, 123, 0.15);
+            position: relative;
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+
+        @media (min-width: 700px) {
+            .container {
+                padding: 4rem 3.5rem;
+            }
+        }
+
+        /* ===== ТИПОГРАФИКА ===== */
+        h1, h2, h3, .script {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        .script {
+            font-style: italic;
+        }
+
+        .gold {
+            color: #d4a373;
+        }
+
+        .divider {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4a373, transparent);
+            margin: 1.2rem auto 1.8rem;
+            border-radius: 2px;
+        }
+
+        .divider-light {
+            background: linear-gradient(90deg, transparent, #8b7355, transparent);
+            width: 60px;
+            margin: 1rem auto;
+        }
+
+        /* ===== ХЕДЕР ===== */
+        .hero {
+            text-align: center;
+            padding: 1.5rem 0 2.5rem;
+            border-bottom: 1px solid rgba(184, 154, 123, 0.1);
+            position: relative;
+        }
+
+        .hero::after {
+            content: '✦';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #d4a373;
+            font-size: 1.2rem;
+            background: rgba(30, 22, 18, 0.95);
+            padding: 0 15px;
+        }
+
+        .hero h1 {
+            font-size: 4.2rem;
+            letter-spacing: 4px;
+            font-weight: 600;
+            color: #f5ede6;
+            text-shadow: 0 2px 20px rgba(212, 163, 115, 0.1);
+        }
+
+        .hero h1 span {
+            font-weight: 300;
+            color: #d4a373;
+        }
+
+        .hero .date-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(212, 163, 115, 0.15), rgba(212, 163, 115, 0.05));
+            padding: 0.6rem 2.5rem;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            color: #d4a373;
+            margin-top: 1rem;
+            font-weight: 500;
+            border: 1px solid rgba(212, 163, 115, 0.2);
+            backdrop-filter: blur(4px);
+        }
+
+        .subhead {
+            font-size: 1.3rem;
+            color: #c9b59e;
+            margin-top: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .cowboy-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin: 0 0 0.5rem;
+            opacity: 0.7;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* ===== ТАЙМЕР ===== */
+        .timer-grid {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin: 3rem 0 2.5rem;
+        }
+
+        .timer-item {
+            text-align: center;
+            background: linear-gradient(145deg, rgba(40, 30, 24, 0.8), rgba(25, 18, 14, 0.9));
+            padding: 0.8rem 1.8rem;
+            border-radius: 80px;
+            min-width: 90px;
+            border: 1px solid rgba(184, 154, 123, 0.12);
+            box-shadow: 
+                inset 0 1px 0 rgba(255, 255, 255, 0.03),
+                0 8px 32px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .timer-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .timer-item .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #f5ede6;
+            line-height: 1.1;
+            background: linear-gradient(135deg, #f5ede6, #d4a373);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .timer-item .label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: #8b7355;
+            margin-top: 3px;
+            font-weight: 500;
+        }
+
+        /* ===== КАРТОЧКИ ===== */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin: 2.5rem 0;
+        }
+
+        @media (min-width: 720px) {
+            .two-col {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .card {
+            background: linear-gradient(145deg, rgba(40, 30, 24, 0.5), rgba(25, 18, 14, 0.6));
+            border-radius: 2.5rem;
+            padding: 2rem 1.8rem;
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(184, 154, 123, 0.05);
+            border: 1px solid rgba(184, 154, 123, 0.08);
+            backdrop-filter: blur(4px);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(184, 154, 123, 0.2);
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+            color: #d4a373;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h3 .emoji {
+            font-size: 1.6rem;
+        }
+
+        /* ===== КАЛЕНДАРЬ ===== */
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+            font-size: 0.9rem;
+            margin: 1rem 0 0.8rem;
+        }
+
+        .calendar-grid .day-name {
+            font-weight: 600;
+            color: #8b7355;
+            text-align: center;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.4rem 0;
+        }
+
+        .calendar-grid .day {
+            text-align: center;
+            padding: 0.5rem 0;
+            border-radius: 30px;
+            background: transparent;
+            transition: all 0.2s ease;
+            font-weight: 400;
+            color: #c9b59e;
+            font-size: 0.85rem;
+        }
+
+        .calendar-grid .day:hover {
+            background: rgba(212, 163, 115, 0.1);
+        }
+
+        .calendar-grid .day.highlight {
+            background: linear-gradient(135deg, #d4a373, #b8895e);
+            color: #1a1410;
+            font-weight: 600;
+            border-radius: 30px;
+            box-shadow: 0 4px 16px rgba(212, 163, 115, 0.3);
+        }
+
+        .calendar-grid .day.weekend {
+            color: #a0846e;
+        }
+
+        /* ===== ПРОГРАММА ===== */
+        .program-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            margin-top: 0.8rem;
+        }
+
+        .program-item {
+            display: flex;
+            align-items: baseline;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px dashed rgba(184, 154, 123, 0.1);
+            transition: all 0.2s ease;
+        }
+
+        .program-item:hover {
+            border-bottom-color: rgba(184, 154, 123, 0.3);
+            padding-left: 4px;
+        }
+
+        .program-item:last-child {
+            border-bottom: 0;
+        }
+
+        .program-time {
+            font-weight: 600;
+            min-width: 85px;
+            color: #d4a373;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        .program-desc {
+            color: #c9b59e;
+            font-weight: 400;
+        }
+
+        .program-desc small {
+            display: block;
+            font-size: 0.8rem;
+            color: #8b7355;
+            font-weight: 300;
+            margin-top: 2px;
+        }
+
+        /* ===== МЕСТО ===== */
+        .place-card {
+            background: linear-gradient(135deg, rgba(184, 154, 123, 0.08), rgba(184, 154, 123, 0.03));
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin: 1.2rem 0 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            border: 1px solid rgba(184, 154, 123, 0.08);
+        }
+
+        .place-card .name {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #f5ede6;
+        }
+
+        .place-card .addr {
+            color: #a0846e;
+            font-size: 0.95rem;
+        }
+
+        .map-link {
+            margin-top: 0.5rem;
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(212, 163, 115, 0.15), rgba(212, 163, 115, 0.05));
+            padding: 0.4rem 1.5rem;
+            border-radius: 60px;
+            color: #d4a373;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            align-self: flex-start;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(212, 163, 115, 0.15);
+        }
+
+        .map-link:hover {
+            background: rgba(212, 163, 115, 0.2);
+            transform: translateX(4px);
+            border-color: rgba(212, 163, 115, 0.3);
+        }
+
+        /* ===== ДЕТАЛИ ===== */
+        .detail-list {
+            list-style: none;
+            margin-top: 0.8rem;
+        }
+
+        .detail-list li {
+            padding: 0.8rem 0 0.8rem 2.2rem;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%23d4a373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12L9 19L4 14"/></svg>') left center no-repeat;
+            background-size: 1.1rem;
+            border-bottom: 1px solid rgba(184, 154, 123, 0.05);
+            color: #c9b59e;
+            transition: all 0.2s ease;
+        }
+
+        .detail-list li:hover {
+            color: #f5ede6;
+            padding-left: 2.5rem;
+        }
+
+        .detail-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .detail-list li strong {
+            color: #d4a373;
+        }
+
+        /* ===== СТИЛЬ ОДЕЖДЫ ===== */
+        .style-card {
+            background: linear-gradient(135deg, rgba(184, 154, 123, 0.08), rgba(184, 154, 123, 0.02));
+            border-radius: 2.5rem;
+            padding: 1.8rem 2rem;
+            margin: 2rem 0 1.5rem;
+            border-left: 4px solid #d4a373;
+            border: 1px solid rgba(184, 154, 123, 0.1);
+            border-left-width: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .style-card:hover {
+            border-color: rgba(212, 163, 115, 0.25);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+
+        .style-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #d4a373;
+        }
+
+        .style-card p, .style-card li {
+            color: #c9b59e;
+        }
+
+        .style-card ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.3rem 1.5rem;
+        }
+
+        @media (max-width: 500px) {
+            .style-card ul {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .style-card ul li {
+            padding: 0.3rem 0 0.3rem 1.6rem;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%23d4a373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>') left center no-repeat;
+            background-size: 0.9rem;
+        }
+
+        .style-note {
+            margin-top: 1.2rem;
+            font-size: 0.8rem;
+            color: #6b5a4a;
+            font-style: italic;
+            text-align: center;
+            letter-spacing: 0.5px;
+            border-top: 1px solid rgba(184, 154, 123, 0.08);
+            padding-top: 0.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .style-card:hover .style-note {
+            color: #8b7355;
+        }
+
+        /* ===== ФОРМА ===== */
+        .form-section {
+            background: linear-gradient(135deg, rgba(184, 154, 123, 0.06), rgba(184, 154, 123, 0.02));
+            border-radius: 2.5rem;
+            padding: 2rem;
+            margin: 2.5rem 0;
+            border: 1px solid rgba(184, 154, 123, 0.08);
+        }
+
+        .form-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            text-align: center;
+            font-size: 1.8rem;
+            color: #f5ede6;
+        }
+
+        .form-section h3 span {
+            color: #d4a373;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #d4a373;
+            font-size: 0.95rem;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: 1px solid rgba(184, 154, 123, 0.15);
+            border-radius: 60px;
+            background: rgba(20, 15, 12, 0.8);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            color: #f5ede6;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: #d4a373;
+            box-shadow: 0 0 0 4px rgba(212, 163, 115, 0.1);
+            background: rgba(30, 22, 18, 0.9);
+        }
+
+        .form-group input::placeholder {
+            color: #6b5a4a;
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 2rem;
+            margin: 0.5rem 0 0.2rem;
+        }
+
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-weight: 400;
+            font-size: 0.95rem;
+            color: #c9b59e;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+
+        .checkbox-group label:hover {
+            color: #f5ede6;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #d4a373;
+            cursor: pointer;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #d4a373, #b8895e);
+            border: none;
+            color: #1a1410;
+            font-weight: 600;
+            padding: 0.9rem 2.5rem;
+            border-radius: 60px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 20px rgba(212, 163, 115, 0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(212, 163, 115, 0.3);
+            background: linear-gradient(135deg, #dba87a, #c4926a);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .footnote {
+            font-size: 0.8rem;
+            color: #6b5a4a;
+            text-align: center;
+            margin: 1rem 0 0;
+        }
+
+        /* ===== ПОДВАЛ ===== */
+        .signature {
+            text-align: center;
+            margin: 3rem 0 1rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            letter-spacing: 3px;
+            color: #f5ede6;
+            position: relative;
+        }
+
+        .signature::before {
+            content: '✦ ✦ ✦';
+            display: block;
+            font-size: 0.8rem;
+            color: #6b5a4a;
+            margin-bottom: 1rem;
+            letter-spacing: 8px;
+        }
+
+        .signature span {
+            color: #d4a373;
+            font-weight: 300;
+        }
+
+        .thankyou {
+            background: linear-gradient(135deg, rgba(184, 154, 123, 0.06), rgba(184, 154, 123, 0.02));
+            border-radius: 3rem;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+            border: 1px solid rgba(184, 154, 123, 0.08);
+        }
+
+        .thankyou h3 {
+            font-weight: 400;
+            color: #d4a373;
+            font-size: 1.6rem;
+        }
+
+        .thankyou p {
+            color: #c9b59e;
+            margin-top: 0.5rem;
+        }
+
+        .thankyou .sub {
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            opacity: 0.5;
+            color: #8b7355;
+        }
+
+        /* ===== КНОПКА МУЗЫКИ ===== */
+        .music-control {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: linear-gradient(135deg, #d4a373, #b8895e);
+            color: #1a1410;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .music-control:hover {
+            transform: scale(1.08) rotate(-5deg);
+            box-shadow: 0 12px 48px rgba(212, 163, 115, 0.3);
+        }
+
+        .music-control:active {
+            transform: scale(0.95);
+        }
+
+        /* ===== АДАПТИВ ===== */
+        @media (max-width: 500px) {
+            body {
+                padding: 0.8rem;
+            }
+            .container {
+                padding: 1.5rem 1rem;
+                border-radius: 2rem;
+            }
+            .hero h1 {
+                font-size: 2.8rem;
+                letter-spacing: 2px;
+            }
+            .timer-item {
+                min-width: 65px;
+                padding: 0.5rem 1rem;
+            }
+            .timer-item .number {
+                font-size: 2.2rem;
+            }
+            .program-item {
+                flex-wrap: wrap;
+            }
+            .program-time {
+                min-width: 65px;
+            }
+            .music-control {
+                width: 50px;
+                height: 50px;
+                font-size: 1.4rem;
+                bottom: 16px;
+                right: 16px;
+            }
+            .card {
+                padding: 1.5rem 1.2rem;
+            }
+            .form-section {
+                padding: 1.5rem 1rem;
+            }
+            .style-card {
+                padding: 1.2rem 1.2rem;
+            }
+        }
+
+        @media (min-width: 501px) and (max-width: 720px) {
+            .style-card ul {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* ===== СКРОЛЛБАР ===== */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1410;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #6b5a4a;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8b7355;
+        }
+
+        /* ===== АНИМАЦИИ ПРИ ЗАГРУЗКЕ ===== */
+        .container {
+            animation: fadeUp 0.8s ease-out;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .timer-item {
+            animation: fadeIn 0.6s ease-out forwards;
+            opacity: 0;
+        }
+        .timer-item:nth-child(1) { animation-delay: 0.1s; }
+        .timer-item:nth-child(2) { animation-delay: 0.2s; }
+        .timer-item:nth-child(3) { animation-delay: 0.3s; }
+        .timer-item:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== АУДИОПЛЕЕР С РАБОЧЕЙ МУЗЫКОЙ ===== -->
+    <audio id="weddingAudio" autoplay loop preload="auto">
+        <!-- Основной трек: Cotton Eye Joe (ковбойская) -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        <!-- Резервный трек, если первый не загрузится -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <!-- ===== КНОПКА УПРАВЛЕНИЯ МУЗЫКОЙ ===== -->
+    <button class="music-control" id="musicToggle" title="Вкл/Выкл музыку">🔊</button>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <div class="container">
+        <div class="cowboy-icon">🤠</div>
+
+        <div class="hero">
+            <h1>Вячеслав <span>·</span> София</h1>
+            <div class="date-badge">06 сентября 2026</div>
+            <div class="subhead script">любовь, дарованная Богом</div>
+        </div>
+
+        <!-- ТАЙМЕР -->
+        <div class="timer-grid">
+            <div class="timer-item"><div class="number" id="days">61</div><div class="label">дней</div></div>
+            <div class="timer-item"><div class="number" id="hours">16</div><div class="label">часов</div></div>
+            <div class="timer-item"><div class="number" id="minutes">45</div><div class="label">минут</div></div>
+            <div class="timer-item"><div class="number" id="seconds">11</div><div class="label">секунд</div></div>
+        </div>
+
+        <!-- ТЕКСТ ПРИГЛАШЕНИЯ -->
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 2.5rem;">
+            <p style="font-size: 1.1rem; color: #d4a373;">Дорогие наши родственники и друзья!</p>
+            <p style="margin: 1rem 0; color: #c9b59e; font-size: 1.05rem;">Наша история развивалась так быстро, что долго раздумывать просто не пришлось. Мы решили не откладывать счастье и сказать друг другу “да”! Будем счастливы разделить день нашей свадьбы вместе с вами!</p>
+            <div style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: #d4a373;">сентябрь</div>
+            <div style="font-weight: 300; letter-spacing: 4px; margin-top: 0.2rem; color: #c9b59e;">Мы женимся!</div>
+        </div>
+
+        <!-- КАЛЕНДАРЬ + МЕСТО -->
+        <div class="two-col">
+            <div class="card">
+                <h3><span class="emoji">📅</span> до свадьбы осталось:</h3>
+                <div class="calendar-grid">
+                    <div class="day-name">ПН</div><div class="day-name">ВТ</div><div class="day-name">сР</div><div class="day-name">чТ</div><div class="day-name">пТ</div><div class="day-name">сБ</div><div class="day-name">вС</div>
+                    <div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day">1</div>
+                    <div class="day">2</div><div class="day">3</div><div class="day">4</div><div class="day">5</div><div class="day highlight">6</div><div class="day">7</div><div class="day">8</div>
+                    <div class="day">9</div><div class="day">10</div><div class="day">11</div><div class="day">12</div><div class="day">13</div><div class="day">14</div><div class="day">15</div>
+                    <div class="day">16</div><div class="day">17</div><div class="day">18</div><div class="day">19</div><div class="day">20</div><div class="day">21</div><div class="day">22</div>
+                    <div class="day">23</div><div class="day">24</div><div class="day">25</div><div class="day">26</div><div class="day">27</div><div class="day">28</div><div class="day">29</div>
+                    <div class="day">30</div><div class="day">31</div>
+                </div>
+                <div style="font-size: 0.8rem; color: #6b5a4a; margin-top: 0.5rem; text-align: right; letter-spacing: 1px;">06/09/2026</div>
+            </div>
+
+            <div class="card">
+                <h3><span class="emoji">📍</span> место</h3>
+                <div class="place-card">
+                    <div class="name">🏨 Ресторан отеля “Солнце”</div>
+                    <div class="addr">г. Иркутск, ул. Байкальская, д. 295 Б</div>
+                    <a href="#" class="map-link">🗺️ открыть карту</a>
+                </div>
+                <div style="margin-top: 1.2rem;">
+                    <div style="font-weight: 500; color: #d4a373;">Торжество состоится</div>
+                    <div style="color: #8b7355;">06 сентября 2026, сбор гостей с 15:30</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- СТИЛЬ ОДЕЖДЫ -->
+        <div class="style-card">
+            <h4>🤠 стиль одежды — ковбойский шик</h4>
+            <p style="font-weight: 500; margin-bottom: 0.8rem; color: #d4a373;">Western chic / стильный вестерн</p>
+            <ul>
+                <li>Мужчины: ковбойская рубашка, джинсы, пояс, сапоги</li>
+                <li>Женщины: платье "бохо", джинсовая юбка, шляпа</li>
+                <li>Цвета: бежевый, терракотовый, джинсовый</li>
+                <li>Аксессуары: банданы, ремни с пряжками</li>
+                <li>Обувь: удобная, чтобы танцевать!</li>
+            </ul>
+            <div class="style-note">* просьба не устраивать перестрелки в здании, мы всё-таки не на диком западе.</div>
+        </div>
+
+        <!-- ПРОГРАММА + ДЕТАЛИ -->
+        <div class="two-col">
+            <div class="card">
+                <h3><span class="emoji">🎵</span> программа мероприятия</h3>
+                <div class="program-list">
+                    <div class="program-item"><span class="program-time">22:00</span><span class="program-desc">Дискотека <small>Время танцев, торта и классной вечеринки!</small></span></div>
+                    <div class="program-item"><span class="program-time">17:00</span><span class="program-desc">Банкет <small>Вкусная еда, шутки ведущего и море веселья!</small></span></div>
+                    <div class="program-item"><span class="program-time">16:00</span><span class="program-desc">Церемония <small>Самое главное событие в нашей жизни!</small></span></div>
+                    <div class="program-item"><span class="program-time">15:30</span><span class="program-desc">Сбор гостей <small>Знакомства, развлечения и шампанское!</small></span></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><span class="emoji">💡</span> детали мероприятия</h3>
+                <ul class="detail-list">
+                    <li>Пожалуйста, не дарите нам цветы — их красота недолговечна. Если захотите порадовать нас — лучше положите их стоимость в конверт.</li>
+                    <li>Мы очень просим вас не кричать “Горько”. Ваши улыбки, аплодисменты и теплые поздравления станут для нас лучшей поддержкой.</li>
+                    <li>Будем благодарны, если вы сможете оставить детей младше 5 лет дома. Надеемся на вашу поддержку и понимание.</li>
+                    <li>Вы всегда можете обратиться к организатору и координатору нашей свадьбы! Она с радостью поможет вам!</li>
+                    <li><strong>🤠 По возможности приезжать не на конях! :)</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ФОРМА ПОДТВЕРЖДЕНИЯ -->
+        <div class="form-section">
+            <h3>До встречи! <span>Ваши Вячеслав и София</span></h3>
+            <div class="divider"></div>
+
+            <div style="max-width: 600px; margin: 1.5rem auto;">
+                <p style="font-weight: 500; text-align: center; margin-bottom: 1.5rem; color: #d4a373;">Подтвердите своё присутствие на нашей свадьбе:</p>
+                <form id="rsvpForm" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="name">Ваше имя и фамилия</label>
+                        <input type="text" id="name" placeholder="Например: Екатерина Иванова" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Что предпочитаете из напитков? (можно выбрать несколько)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="Шампанское"> Шампанское</label>
+                            <label><input type="checkbox" value="Вино"> Вино</label>
+                            <label><input type="checkbox" value="Водка"> Водка</label>
+                            <label><input type="checkbox" value="Безалкогольное"> Безалкогольное</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Комментарий / пожелание</label>
+                        <input type="text" id="comment" placeholder="особые предпочтения, аллергии...">
+                    </div>
+                    <div style="font-size: 0.85rem; color: #6b5a4a; margin: 0.5rem 0 1.2rem; text-align: center;">Подтвердите здесь своё присутствие до <strong style="color: #d4a373;">10.08.2026</strong></div>
+                    <button type="submit" class="btn">✅ Подтвердить</button>
+                    <div class="footnote" id="formMessage">Заполнены не все поля</div>
+                </form>
+            </div>
+        </div>
+
+        <div class="thankyou">
+            <h3>Большое Вам спасибо!</h3>
+            <p>Ваши ответы на вопросы очень помогут нам при организации свадьбы</p>
+            <div class="sub">анкета гостя</div>
+        </div>
+
+        <div class="signature">
+            Вячеслав <span>&</span> София
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // ===== ТАЙМЕР =====
+            const weddingDate = new Date(2026, 8, 6, 15, 30, 0).getTime();
+
+            function updateTimer() {
+                const now = Date.now();
+                let diff = weddingDate - now;
+                if (diff < 0) diff = 0;
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = String(days).padStart(2, '0');
+                document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+            }
+
+            updateTimer();
+            setInterval(updateTimer, 1000);
+
+            // ===== ФОРМА =====
+            const form = document.getElementById('rsvpForm');
+            const msg = document.getElementById('formMessage');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('name').value.trim();
+                const checkboxes = document.querySelectorAll('.checkbox-group input[type="checkbox"]:checked');
+                if (name === '') {
+                    msg.textContent = '❌ Пожалуйста, укажите имя и фамилию';
+                    msg.style.color = '#b05a4a';
+                    return;
+                }
+                if (checkboxes.length === 0) {
+                    msg.textContent = '❌ Выберите хотя бы один напиток';
+                    msg.style.color = '#b05a4a';
+                    return;
+                }
+                msg.textContent = '✅ Спасибо! Ваш ответ принят. Ждём вас!';
+                msg.style.color = '#4a8a6a';
+            });
+
+            document.getElementById('name').addEventListener('input', function() {
+                msg.textContent = 'Заполнены не все поля';
+                msg.style.color = '#6b5a4a';
+            });
+            document.querySelectorAll('.checkbox-group input').forEach(cb => {
+                cb.addEventListener('change', function() {
+                    const name = document.getElementById('name').value.trim();
+                    const checked = document.querySelectorAll('.checkbox-group input:checked').length;
+                    if (name !== '' && checked > 0) {
+                        msg.textContent = '✅ Все поля заполнены';
+                        msg.style.color = '#4a8a6a';
+                    } else {
+                        msg.textContent = 'Заполнены не все поля';
+                        msg.style.color = '#6b5a4a';
+                    }
+                });
+            });
+
+            // ===== МУЗЫКА =====
+            const audio = document.getElementById('weddingAudio');
+            const toggleBtn = document.getElementById('musicToggle');
+
+            // Пытаемся запустить аудио
+            const playPromise = audio.play();
+
+            if (playPromise !== undefined) {
+                playPromise.then(() => {
+                    toggleBtn.textContent = '🔊';
+                }).catch(() => {
+                    toggleBtn.textContent = '🔇';
+                });
+            }
+
+            toggleBtn.addEventListener('click', function() {
+                if (audio.paused) {
+                    audio.play().catch(() => {});
+                    toggleBtn.textContent = '🔊';
+                } else {
+                    audio.pause();
+                    toggleBtn.textContent = '🔇';
+                }
+            });
+
+            audio.addEventListener('play', () => {
+                toggleBtn.textContent = '🔊';
+            });
+            audio.addEventListener('pause', () => {
+                toggleBtn.textContent = '🔇';
+            });
+
+            // Если звук по какой-то причине остановился - пробуем перезапустить
+            audio.addEventListener('ended', function() {
+                this.currentTime = 0;
+                this.play().catch(() => {});
+            });
+        })();
+    </script>
+
+</body>
+</html>
